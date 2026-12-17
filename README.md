@@ -123,4 +123,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0511-game-play-analysis-i](https://github.com/Vipulbijalwan/leetcode/tree/master/0511-game-play-analysis-i) |
 | [0577-employee-bonus](https://github.com/Vipulbijalwan/leetcode/tree/master/0577-employee-bonus) |
 | [0596-classes-with-at-least-5-students](https://github.com/Vipulbijalwan/leetcode/tree/master/0596-classes-with-at-least-5-students) |
+| [1158-market-analysis-i](https://github.com/Vipulbijalwan/leetcode/tree/master/1158-market-analysis-i) |
 <!---LeetCode Topics End-->
